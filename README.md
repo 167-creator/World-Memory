@@ -1,22 +1,29 @@
-# World-Memory
-一个基于 Python 的个人旅行足迹与记忆管理工具。将去过的地方在可视化的地图上点亮，记录时间与照片，并计划接入大模型（LLM）提供智能旅行建议。你的专属旅行相册与记忆集。          A Python-based personal travel memory map. Light up your visited cities with photos, and get AI-powered travel suggestions.
-我的世界记忆
-一张世界地图
-去旅行到一个地方，会点亮，可以在这个地方存入照片
-系统会记录你首次到这个地方的时间
-每次到一个地方系统都会记录
-可以把这个软件当做旅行相册
-也可以把它当做你的旅行记忆集
-后期可以添加大模型，当用户初次到这个地方时可以给予旅行建议
-当用户上传图片，可以进行分析
-当用户第二次来到这个地方，可以根据上次上传的图片进行分析，然后给用户这次游玩的建议
-初次设计可以不把地图设计的太过详细，设置国家，城市即可
-Minecraft Memory
-A world map.
-When you travel to a place, it lights up. You can save photos there.
-The system records the time you first visit the location, and logs every subsequent visit.
-This app can serve as your travel album and a collection of your travel memories.
-A large language model can be integrated later. When a user visits a place for the first time, it provides travel recommendations.
-It can analyze the photos uploaded by the user.
-When the user visits the same place a second time, it analyzes the photos uploaded last time and offers suggestions for this trip.
-In the initial design, the map need not be overly detailed; only countries and cities are required.
+# 🌍 World-Memory (我的世界记忆)
+
+> 一个基于 Python 的个人旅行足迹与记忆管理工具。将去过的地方在可视化地图上点亮，记录时间与照片，并结合大模型 (LLM) 提供智能旅行建议。你的专属旅行相册与记忆集。
+
+*A Python-based personal travel memory map. Light up your visited cities with photos, and get AI-powered travel suggestions.*
+
+## ✨ 核心功能 (Features)
+
+- **🗺️ 足迹点亮**：一张极简的世界/国家/城市地图。旅行到新地方即可点亮，直观展示你的足迹。
+- **📸 时光相册**：在每个点亮的地点存入照片，系统自动记录首次到达及后续访问的时间。
+- **🤖 AI 智能旅行伴侣 (规划中)**：
+  - 首次到达某地：结合大模型给出定制化的旅行建议。
+  - 再次回访某地：AI 会分析你上次上传的照片与游记，为你这次的重游提供新玩法建议（避开上次去过的坑/推荐新路线）。
+
+## 🚀 开发计划 (Roadmap)
+
+- [ ] **v0.1 - MVP 核心版**：支持输入城市与国家，在基础地图上实现“点亮”效果与基础交互。
+- [ ] **v0.2 - 相册版**：支持上传照片，并按时间轴生成旅行记忆集。
+- [ ] **v0.3 - AI 赋能版**：接入大模型 API (如 GPT/通义千问)，实现根据照片和历史的智能建议。
+
+## 🛠️ 技术栈 (Tech Stack)
+*   Python (计划使用 `Streamlit` / `Folium` / `Echarts` 等库)
+*   大语言模型 API (LLM API)
+
+## 💡 为什么做这个项目？
+作为人工智能专业的学生，我希望通过这个开源项目，将代码逻辑与人文记忆结合。在锻炼全栈开发能力的同时，做一个对所有人都有温度的“记忆容器”。
+
+---
+*README 正在不断完善中，欢迎 Star 或提交 Issue 一起交流！*
